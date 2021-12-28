@@ -1,0 +1,1 @@
+The goal of this project was to develop a high-level Verilog project on the FPGA. This project achieved this by implementing a VGA controller in unison with Arduino inputs in order to create a 2D platformer. This wiki includes pictures and a video of the project. All Verilog and Arduino code can be found under project_code in the code section of this repository.
